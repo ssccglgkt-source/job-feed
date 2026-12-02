@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:57:52.689803Z",
+ "updated": "2026-12-02T19:52:28.975421Z",
  "jobs": [
   {
    "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
@@ -8,16 +8,22 @@
    "first_seen": "2026-12-02"
   },
   {
+   "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/psbltoct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-02"
+  },
+  {
    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
    "url": "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
    "source": "UPSC",
    "first_seen": "2026-12-01"
-  },
-  {
-   "title": "Scores of Online Main Examination for CRP-PO/MT-XVI",
-   "url": "https://www.ibps.in/index.php/management-trainees-xvi/",
-   "source": "IBPS",
-   "first_seen": "2026-11-27"
   },
   {
    "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
@@ -34,12 +40,6 @@
   {
    "title": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
    "url": "https://ibpsreg.ibps.in/sbirscooct26/",
-   "source": "IBPS",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "title": "SBI Recruitment of Specialist Cadre Officer (Assistant Manager -Engineer (Fire)) Registration From 04-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/sbiameoct26/",
    "source": "IBPS",
    "first_seen": "2026-11-26"
   },
