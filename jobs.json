@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:52:45.478907Z",
+ "updated": "2026-12-06T18:43:22.501416Z",
  "jobs": [
   {
    "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
@@ -428,6 +428,24 @@
    "first_seen": "2026-11-21"
   },
   {
+   "title": "MANIT Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions Registration From 13-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/manitboct26/",
+   "source": "IBPS",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "title": "RECRUITMENT EXAMS",
+   "url": "https://www.ibps.in/index.php/recruitment/",
+   "source": "IBPS",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+   "url": "https://www.ibps.in/index.php/services",
+   "source": "IBPS",
+   "first_seen": "2026-11-21"
+  },
+  {
    "title": "Recruitment Results",
    "url": "https://sbi.co.in/web/careers/recruitment-results",
    "source": "SBI",
@@ -467,24 +485,6 @@
    "title": "Recruitment Agencies/International Employer",
    "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
    "source": "NCS",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "MANIT Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions Registration From 13-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/manitboct26/",
-   "source": "IBPS",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "RECRUITMENT EXAMS",
-   "url": "https://www.ibps.in/index.php/recruitment/",
-   "source": "IBPS",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
-   "url": "https://www.ibps.in/index.php/services",
-   "source": "IBPS",
    "first_seen": "2026-11-21"
   }
  ]
