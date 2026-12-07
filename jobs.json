@@ -1,41 +1,23 @@
 {
- "updated": "2026-12-07T13:03:57.061770Z",
+ "updated": "2026-12-07T19:03:08.335147Z",
  "jobs": [
   {
-   "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
-   "url": "https://ibpsreg.ibps.in/psbltoct26/",
+   "title": "RECRUITMENT EXAMS",
+   "url": "https://www.ibps.in/recruitment/",
    "source": "IBPS",
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-07"
   },
   {
-   "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+   "url": "https://www.ibps.in/services/",
    "source": "IBPS",
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-07"
   },
   {
    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
    "url": "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
    "source": "UPSC",
    "first_seen": "2026-12-01"
-  },
-  {
-   "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
-   "source": "IBPS",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "title": "SIDBI Recruitment of Officers Registration From 21-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/sidbimay26/",
-   "source": "IBPS",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "title": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/sbirscooct26/",
-   "source": "IBPS",
-   "first_seen": "2026-11-26"
   },
   {
    "title": "Document Verification Program: Integrated 71st Combined Competitive Examination",
@@ -59,12 +41,6 @@
    "title": "Results: Research Officer (Preliminary) Competitive Examination. (Advt. No. 08/2026)",
    "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
    "source": "BPSC",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "title": "SBI Recruitment Of Specialist Cadre Officers on Regular Basis Registration From 20-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/sbifteoct26/",
-   "source": "IBPS",
    "first_seen": "2026-11-25"
   },
   {
@@ -419,24 +395,6 @@
    "title": "Important Notice: Click here to Know Your Examination Details and Download e-Admit Card.",
    "url": "https://apply-csbc.com/csbc_0225_weadmit/applicationIndex",
    "source": "CSBC Bihar",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "MANIT Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions Registration From 13-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/manitboct26/",
-   "source": "IBPS",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "RECRUITMENT EXAMS",
-   "url": "https://www.ibps.in/index.php/recruitment/",
-   "source": "IBPS",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
-   "url": "https://www.ibps.in/index.php/services",
-   "source": "IBPS",
    "first_seen": "2026-11-21"
   },
   {
