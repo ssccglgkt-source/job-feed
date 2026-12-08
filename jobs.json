@@ -1,17 +1,65 @@
 {
- "updated": "2026-12-08T01:00:11.874456Z",
+ "updated": "2026-12-08T07:06:38.957944Z",
  "jobs": [
   {
-   "title": "RECRUITMENT EXAMS",
-   "url": "https://www.ibps.in/recruitment/",
+   "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
+   "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
    "source": "IBPS",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/psbltoct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/sidbimay26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "SBI Recruitment Of Specialist Cadre Officers on Regular Basis Registration From 20-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/sbifteoct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "MANIT Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions Registration From 13-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/manitboct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/sbirscooct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "RECRUITMENT EXAMS",
+   "url": "https://www.ibps.in/index.php/recruitment/",
+   "source": "IBPS",
+   "first_seen": "2026-12-08"
   },
   {
    "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
-   "url": "https://www.ibps.in/services/",
+   "url": "https://www.ibps.in/index.php/services",
    "source": "IBPS",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
   },
   {
    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
