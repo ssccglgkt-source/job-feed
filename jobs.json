@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T18:41:53.723618Z",
+ "updated": "2026-12-17T00:50:24.762027Z",
  "jobs": [
+  {
+   "title": "Recruitment Results",
+   "url": "https://sbi.co.in/web/careers/recruitment-results",
+   "source": "SBI",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Recruitment Results & Archive",
+   "url": "https://sbi.co.in/web/careers/recruitment-results-archive",
+   "source": "SBI",
+   "first_seen": "2026-12-17"
+  },
   {
    "title": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
    "url": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
