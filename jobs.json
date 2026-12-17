@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T12:48:13.435481Z",
+ "updated": "2026-12-17T18:34:36.508811Z",
  "jobs": [
+  {
+   "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+   "url": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+   "source": "IBPS",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Scores of Online Main Examination for CRP-SPL-XVI",
+   "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+   "source": "IBPS",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nseclnove26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "MANIT Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions Registration From 13-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/manitboct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-17"
+  },
   {
    "title": "Recruitment Results",
    "url": "https://sbi.co.in/web/careers/recruitment-results",
@@ -12,18 +48,6 @@
    "url": "https://sbi.co.in/web/careers/recruitment-results-archive",
    "source": "SBI",
    "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
-   "url": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
-   "source": "IBPS",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
-   "url": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
-   "source": "IBPS",
-   "first_seen": "2026-12-08"
   },
   {
    "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
@@ -50,20 +74,8 @@
    "first_seen": "2026-12-08"
   },
   {
-   "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
-   "url": "https://ibpsreg.ibps.in/psbltoct26/",
-   "source": "IBPS",
-   "first_seen": "2026-12-08"
-  },
-  {
    "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
    "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
-   "source": "IBPS",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "title": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/sbirscooct26/",
    "source": "IBPS",
    "first_seen": "2026-12-08"
   },
