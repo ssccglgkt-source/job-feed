@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-18T12:42:27.343905Z",
+ "updated": "2026-12-18T18:38:19.627385Z",
  "jobs": [
   {
    "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
    "url": "https://www.ibps.in/index.php/rural-bank-xv/",
    "source": "IBPS",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "RECRUITMENT RESULTS",
+   "url": "https://sbi.co.in/en/web/careers/recruitment-results",
+   "source": "SBI",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "RECRUITMENT ARCHIVE",
+   "url": "https://sbi.co.in/en/web/careers/recruitment-results-archive",
+   "source": "SBI",
    "first_seen": "2026-12-18"
   },
   {
