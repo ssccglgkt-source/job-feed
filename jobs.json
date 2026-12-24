@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:56:37.297942Z",
+ "updated": "2026-12-24T13:19:00.278839Z",
  "jobs": [
   {
    "title": "Important Notice: Integrated 72nd Combined (Preliminary) Competitive Examination.",
@@ -218,18 +218,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
-   "source": "IBPS",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
-   "url": "https://ibpsreg.ibps.in/nseclnove26/",
-   "source": "IBPS",
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "Recruitment Results",
    "url": "https://sbi.co.in/web/careers/recruitment-results",
    "source": "SBI",
@@ -239,6 +227,18 @@
    "title": "Recruitment Results & Archive",
    "url": "https://sbi.co.in/web/careers/recruitment-results-archive",
    "source": "SBI",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "source": "IBPS",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nseclnove26/",
+   "source": "IBPS",
    "first_seen": "2026-12-17"
   },
   {
