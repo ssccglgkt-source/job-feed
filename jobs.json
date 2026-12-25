@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:34:05.838542Z",
+ "updated": "2026-12-25T04:42:39.009409Z",
  "jobs": [
   {
    "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
@@ -494,6 +494,12 @@
    "first_seen": "2026-11-21"
   },
   {
+   "title": "Recruitment Agencies/International Employer",
+   "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
+   "source": "NCS",
+   "first_seen": "2026-11-21"
+  },
+  {
    "title": "VacanciesVacancies",
    "url": "https://www.indiapost.gov.in/vacancies",
    "source": "India Post",
@@ -509,12 +515,6 @@
    "title": "Recruitment RulesRecruitment Rules",
    "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
    "source": "India Post",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "Recruitment Agencies/International Employer",
-   "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
-   "source": "NCS",
    "first_seen": "2026-11-21"
   }
  ]
