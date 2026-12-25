@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-25T13:07:16.438307Z",
+ "updated": "2026-12-25T22:34:52.891509Z",
  "jobs": [
+  {
+   "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+   "source": "IBPS",
+   "first_seen": "2026-12-25"
+  },
   {
    "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
    "url": "https://ibpsreg.ibps.in/cabocdonov26/",
@@ -234,12 +240,6 @@
    "url": "https://sbi.co.in/web/careers/recruitment-results-archive",
    "source": "SBI",
    "first_seen": "2026-12-17"
-  },
-  {
-   "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
-   "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
-   "source": "IBPS",
-   "first_seen": "2026-12-08"
   },
   {
    "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
