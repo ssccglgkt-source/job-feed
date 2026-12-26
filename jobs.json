@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T04:39:09.087886Z",
+ "updated": "2026-12-26T12:30:50.812578Z",
  "jobs": [
+  {
+   "title": "Recruitment Results",
+   "url": "https://sbi.co.in/web/careers/recruitment-results",
+   "source": "SBI",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Recruitment Results & Archive",
+   "url": "https://sbi.co.in/web/careers/recruitment-results-archive",
+   "source": "SBI",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "RECRUITMENT RESULTS",
+   "url": "https://sbi.co.in/en/web/careers/recruitment-results",
+   "source": "SBI",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "RECRUITMENT ARCHIVE",
+   "url": "https://sbi.co.in/en/web/careers/recruitment-results-archive",
+   "source": "SBI",
+   "first_seen": "2026-12-26"
+  },
   {
    "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
    "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
