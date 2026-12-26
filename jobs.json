@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:34:52.891509Z",
+ "updated": "2026-12-26T04:39:09.087886Z",
  "jobs": [
   {
    "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
@@ -227,18 +227,6 @@
    "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
    "url": "https://ibpsreg.ibps.in/nseclnove26/",
    "source": "IBPS",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Recruitment Results",
-   "url": "https://sbi.co.in/web/careers/recruitment-results",
-   "source": "SBI",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Recruitment Results & Archive",
-   "url": "https://sbi.co.in/web/careers/recruitment-results-archive",
-   "source": "SBI",
    "first_seen": "2026-12-17"
   },
   {
@@ -494,12 +482,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "title": "Recruitment Agencies/International Employer",
-   "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
-   "source": "NCS",
-   "first_seen": "2026-11-21"
-  },
-  {
    "title": "VacanciesVacancies",
    "url": "https://www.indiapost.gov.in/vacancies",
    "source": "India Post",
@@ -515,6 +497,12 @@
    "title": "Recruitment RulesRecruitment Rules",
    "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
    "source": "India Post",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "title": "Recruitment Agencies/International Employer",
+   "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
+   "source": "NCS",
    "first_seen": "2026-11-21"
   }
  ]
