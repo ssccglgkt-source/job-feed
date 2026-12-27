@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:28:28.813670Z",
+ "updated": "2026-12-27T04:21:27.218721Z",
  "jobs": [
   {
    "title": "Recruitment Results",
@@ -10,18 +10,6 @@
   {
    "title": "Recruitment Results & Archive",
    "url": "https://sbi.co.in/web/careers/recruitment-results-archive",
-   "source": "SBI",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "RECRUITMENT RESULTS",
-   "url": "https://sbi.co.in/en/web/careers/recruitment-results",
-   "source": "SBI",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "RECRUITMENT ARCHIVE",
-   "url": "https://sbi.co.in/en/web/careers/recruitment-results-archive",
    "source": "SBI",
    "first_seen": "2026-12-26"
   },
