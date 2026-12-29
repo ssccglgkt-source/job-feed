@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-28T15:38:49.665539Z",
+ "updated": "2026-12-29T01:34:07.205475Z",
  "jobs": [
+  {
+   "title": "RECRUITMENT RESULTS",
+   "url": "https://sbi.co.in/en/web/careers/recruitment-results",
+   "source": "SBI",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "RECRUITMENT ARCHIVE",
+   "url": "https://sbi.co.in/en/web/careers/recruitment-results-archive",
+   "source": "SBI",
+   "first_seen": "2026-12-29"
+  },
   {
    "title": "Important Notice-Ref.:Advt. No.-05/2025: Regarding Cancellation of Mains Written Examination",
    "url": "https://bpssc.bihar.gov.in/Notices/Exam Cancel Pdf.pdf",
