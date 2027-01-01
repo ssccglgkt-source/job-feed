@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:34:42.597984Z",
+ "updated": "2027-01-01T23:20:26.875015Z",
  "jobs": [
   {
    "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
@@ -518,6 +518,12 @@
    "first_seen": "2026-11-21"
   },
   {
+   "title": "Recruitment Agencies/International Employer",
+   "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
+   "source": "NCS",
+   "first_seen": "2026-11-21"
+  },
+  {
    "title": "VacanciesVacancies",
    "url": "https://www.indiapost.gov.in/vacancies",
    "source": "India Post",
@@ -533,12 +539,6 @@
    "title": "Recruitment RulesRecruitment Rules",
    "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
    "source": "India Post",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "Recruitment Agencies/International Employer",
-   "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
-   "source": "NCS",
    "first_seen": "2026-11-21"
   }
  ]
