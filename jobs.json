@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T23:20:26.875015Z",
+ "updated": "2027-01-02T04:54:33.788840Z",
  "jobs": [
+  {
+   "title": "RECRUITMENT RESULTS",
+   "url": "https://sbi.co.in/en/web/careers/recruitment-results",
+   "source": "SBI",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "RECRUITMENT ARCHIVE",
+   "url": "https://sbi.co.in/en/web/careers/recruitment-results-archive",
+   "source": "SBI",
+   "first_seen": "2027-01-02"
+  },
   {
    "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
    "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
@@ -518,12 +530,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "title": "Recruitment Agencies/International Employer",
-   "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
-   "source": "NCS",
-   "first_seen": "2026-11-21"
-  },
-  {
    "title": "VacanciesVacancies",
    "url": "https://www.indiapost.gov.in/vacancies",
    "source": "India Post",
@@ -539,6 +545,12 @@
    "title": "Recruitment RulesRecruitment Rules",
    "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
    "source": "India Post",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "title": "Recruitment Agencies/International Employer",
+   "url": "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
+   "source": "NCS",
    "first_seen": "2026-11-21"
   }
  ]
